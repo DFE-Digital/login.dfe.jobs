@@ -34,7 +34,7 @@
     "express": "^4.22.1",
     "i": "^0.3.7",
     "jsonwebtoken": "^9.0.2",
-    "login.dfe.api-client": "^2.0.4-prerelease",
+    "login.dfe.api-client": "^2.0.5-prerelease",
     "login.dfe.api.auth": "2.3.5-prerelease",
     "login.dfe.async-retry": "github:DFE-Digital/login.dfe.async-retry#v2.0.4-prerelease",
     "login.dfe.audit.winston-sequelize-transport": "3.2.7-prerelease",
